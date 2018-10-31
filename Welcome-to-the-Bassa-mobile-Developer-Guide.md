@@ -34,3 +34,14 @@ Directory structure
 * * * ./app/store/ - Redux store configurations.
 * * * ./app/styles/ - Common styles used in the app (i.e. Status bar color).
 * * * ./__tests__/ - Unit testing files.
+
+***
+
+## Here is an Example Development Workflow
+1. Implement the draft Sign-In container and connect to the Redux store.
+`...
+class SignIn {
+...
+}
+export default connect(mapStateToProps, mapDispatchToProps)(SignIn);
+...`
