@@ -46,3 +46,12 @@ class SignIn {
 }
 export default connect(mapStateToProps, mapDispatchToProps)(SignIn);
 ...`
+2.Define the navigation routes.
+
+`...
+const AppNavigator = createStackNavigator({
+...
+  SignIn: { screen: SignIn },
+...
+});
+...`
