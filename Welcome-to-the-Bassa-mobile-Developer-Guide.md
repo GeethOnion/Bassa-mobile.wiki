@@ -39,6 +39,7 @@ Directory structure
 
 ## Here is an Example Development Workflow
 1. Implement the draft Sign-In container and connect to the Redux store.
+
 `...
 class SignIn {
 ...
